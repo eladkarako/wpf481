@@ -4,7 +4,7 @@
     <Platform Name="x64" />
   </Configurations>
   <Folder Name="/Solution Items/" />
-  <Project Path="WpfApp2/WpfApp2.csproj">
+  <Project Path="WpfApp2/WpfApp2.csproj" Id="81686f8f-1155-4311-be44-0782d51b96bc">
     <Platform Solution="*|x64" Project="x64" />
   </Project>
 </Solution>
